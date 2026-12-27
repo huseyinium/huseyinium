@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://huseyinium.com">Website</a> &nbsp;·&nbsp;
+  <a href="https://huseyinkaratas.me">Website</a> &nbsp;·&nbsp;
   <a href="https://arcyai.com">ARCY AI</a> &nbsp;·&nbsp;
   <a href="https://github.com/huseyinium?tab=repositories">Repositories</a>
 </p>
